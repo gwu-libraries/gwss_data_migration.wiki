@@ -22,5 +22,5 @@
    - `docker run --rm -v /data/migration/fedora-4.7.5-export:/data fcrepo_pytools remove-audits --ttl /data/rest.ttl`
 7. Create RDF database
   - docker run --rm -v /data/migration:/data fcrepo_pytools parse-graph --root /data/fedora-4.7.5-export --output /data/gwss-rdf
-8. Run migration script to create zipped files for batched import:
-  - docker run --rm -v /data/migration:/data fcrepo_pytools extract-to-bulkrax --admin-set=ETDs
+8. Run migration script to create zipped files for batched import. Run script once for each Admin Set in the respository.
+  - `docker run --rm -v /data/migration:/data fcrepo_pytools extract-to-bulkrax --admin-set=ETDs`

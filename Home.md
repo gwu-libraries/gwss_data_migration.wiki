@@ -26,3 +26,4 @@
    - `docker run --rm -v /data/migration:/data fcrepo_pytools extract-to-bulkrax --admin-set=ETDs`
 9. Unmount the EBS volume
    - `sudo umount /data/migration`
+10. In the AWS console, detach the volume and attach to the Hyrax 5 instance. (Note that instances must be in the same region and subnet.)

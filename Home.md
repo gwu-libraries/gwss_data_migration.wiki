@@ -24,3 +24,5 @@
    - `docker run --rm -v /data/migration:/data fcrepo_pytools parse-graph --root /data/fedora-4.7.5-export --output /data/gwss-rdf`
 8. Run migration script to create zipped files for batched import. Run script once for each Admin Set in the respository.
    - `docker run --rm -v /data/migration:/data fcrepo_pytools extract-to-bulkrax --admin-set=ETDs`
+9. Unmount the EBS volume
+   - `sudo umount /data/migration`

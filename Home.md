@@ -36,4 +36,6 @@
 12. Create a group to match the group within the Rails app containers. (This will ensure permissions are correctly applied when running the migration script)
     - `sudo groupadd -g 8983 hyrax5`
     - `sudo usermod -a -G hyrax5 ubuntu` (assuming `ubuntu` is the logged in user)
-
+13. Add group permissions (for writing) to the folder containing the files to be imported. 
+   - `sudo chgrp -R /data/migration/bulkrax-imports`
+   - `sudo chmod -R g+w /data/migration/bulkrax-imports`

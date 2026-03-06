@@ -39,3 +39,13 @@
 13. Add group permissions (for writing) to the folder containing the files to be imported. 
     - `sudo chgrp -R /data/migration/bulkrax-imports`
     - `sudo chmod -R g+w /data/migration/bulkrax-imports`
+14. Create a `compose.override.yml` file in the project home directory, in order to establish a bind mount to the migrated data, as follows:
+```
+services:
+    rails:
+        volumes:
+            - /data/migration/bulkrax-imports:/app/scholarspace/tmp/imports
+    worker:
+        volumes:
+            - /data/migration/bulkrax-imports:/app/scholarspace/tmp/imports
+```

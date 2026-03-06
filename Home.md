@@ -1,4 +1,4 @@
-## Prepping the source instance
+## Source 
 
 1. Attach the EBS volume to the EC2 instance (AWS console)
 2. Mount the volume
@@ -27,3 +27,13 @@
 9. Unmount the EBS volume
    - `sudo umount /data/migration`
 10. In the AWS console, detach the volume and attach to the Hyrax 5 instance. (Note that instances must be in the same region and subnet.)
+
+## Target
+
+11. Attach EBS volume 
+    - `sudo mkdir -p /data/migration`
+    - `mount /dev/xvde /data/migration` (assuming the volume is named `xvde`)
+12. Create a group to match the group within the Rails app containers. (This will ensure permissions are correctly applied when running the migration script)
+    - `sudo groupadd -g 8983 hyrax5`
+    - `sudo usermod -a -G hyrax5 ubuntu` (assuming `ubuntu` is the logged in user)
+

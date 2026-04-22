@@ -1,4 +1,5 @@
-
+Extracted from the logs on the `worker` container. 
+Time values shown in seconds.
 ```[
     {
         "job": "Bulkrax::ImportWorkJob",

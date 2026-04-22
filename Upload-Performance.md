@@ -8,12 +8,12 @@
     {
         "job": "Bulkrax::ImportFileSetJob",
         "max": 14.181049999999999,
-        "mean": 2.0787206289308178
+        "mean": 1.5603841588785048
     },
     {
         "job": "ValkyrieCharacterizationJob",
         "max": 119.9008,
-        "mean": 8.53503829059829
+        "mean": 8.531716438162544
     },
     {
         "job": "ContentDepositEventJob",
@@ -37,8 +37,8 @@
     },
     {
         "job": "ValkyrieCreateDerivativesJob",
-        "max": 2197.57322,
-        "mean": 52.37576275140788
+        "max": 2865.25252,
+        "mean": 54.946086550335565
     },
     {
         "job": "Hyrax::GrantEditJob",

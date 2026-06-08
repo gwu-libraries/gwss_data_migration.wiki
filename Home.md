@@ -1,6 +1,8 @@
 ## Source 
 
 1. Attach the EBS volume to the EC2 instance (AWS console)
+   - You'll need the EC2 instance ID
+   - From Volumes on the EC2 dashboard, select the volume, then `Actions`->`Attach volume`
 2. Mount the volume
    - `lsblk` to identify the volume. (Assuming `xvde` is the volume name in what follows)
    - `sudo mkfs -t xfs /dev/xvde` (If using a new volume)
